@@ -6,7 +6,7 @@ break it and fix it: step-by-step lessons in 6 levels, from your first FA read t
 
 [![Try the free Demo](https://img.shields.io/badge/Free_Demo-esysmax.com%2Fdownload-e8772e?style=for-the-badge)](https://esysmax.com/download)
 [![MAX Practice](https://img.shields.io/badge/MAX_Practice-esysmax.com%2Fmax--practice-2b2b2b?style=for-the-badge)](https://esysmax.com/max-practice)
-[![Telegram](https://img.shields.io/badge/Telegram-t.me%2Fesysmax-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/esysmax)
+[![Telegram group](https://img.shields.io/badge/Telegram-Questions%20group-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Esysmaxchat)
 
 ![MAX Practice: 41 lessons, 6 levels, a practice BMW that E-Sys connects to like a real car](screenshots/banner.jpg)
 
